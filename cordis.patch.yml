@@ -1,0 +1,4 @@
+# 本 bundle 自带组合行：Plugins 页的开关直接改这里的 disabled。
+- insert:
+    - id: dsh-style-dial
+      name: dsh-style-dial

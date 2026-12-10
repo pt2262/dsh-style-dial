@@ -1,0 +1,64 @@
+{
+  "name": "dsh-style-dial",
+  "version": "0.1.0",
+  "description": "文风旋钮：在输入框下方实时切换 AI 写作的文风——体裁预设 + 六个语言旋钮 + 去 AI 味开关，改完下一条回复立即生效。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "locale/*.json",
+    "docs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "writing",
+    "style",
+    "tone",
+    "prompt",
+    "文风"
+  ],
+  "author": {
+    "name": "pt2262"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pt2262/dsh-style-dial.git"
+  },
+  "homepage": "https://github.com/pt2262/dsh-style-dial#readme",
+  "bugs": {
+    "url": "https://github.com/pt2262/dsh-style-dial/issues"
+  }
+}

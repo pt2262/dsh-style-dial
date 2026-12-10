@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Writing style dial",
+    "description": "Puts a Writing style entry at the sidebar foot that opens a right-hand drawer: pick a genre (WeChat article, Zhihu answer, Xiaohongshu note, press release, academic, official document, speech, essay, tech blog, commentary), then drag six dials — formality, density, emotion, imagery, sentence rhythm, person — and toggle writing rules such as anti-AI-slop. Every change is written into the system prompt immediately and applies to the next reply. The optional strip under the composer stays hidden by default.",
+    "detail": "docs/DETAIL.md"
+  }
+}
